@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button</title>
+<style type="text/css">
+    *{
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+    }
+    body{
+        width: 100%;
+        height: 100vh;
+        background: rgb(255, 56, 56);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    #btn{
+        background-color: rgb(255, 0, 0);
+        color: aliceblue;
+        font-size: large;
+        font-weight: bold;
+        width: 200px;
+        height: 50px;
+        border-width: 5px;
+        border-color: rgb(56, 0, 0);
+        border-radius: 30px;
+        transition: all .5s;
+        &:hover{
+            border-width: 1px;
+        }
+        cursor: pointer;
+    }
+    #btn:active{
+        font-size: 25px;
+    }
+
+</style>
+</head>
+<body>
+<button id = "btn" onclick="audio.play()"><a href="https://www.google.com/search?q=schneider&sca_esv=e2a3d4919e6a9815&rlz=1C1VDKB_enBR1152BR1152&udm=2&biw=1920&bih=911&sxsrf=APpeQnuXOiqHgKrHOQJyRb0MFXqMDhAPyQ%3A1782774174460&ei=nvlCaunHG6XE5OUPwrCB8AQ&ved=0ahUKEwjpjoirx62VAxUlIrkGHUJYAE4Q4dUDCBE&uact=5&oq=schneider&gs_lp=Egtnd3Mtd2l6LWltZyIJc2NobmVpZGVyMgcQIxjJAhgnMgcQIxjJAhgnMggQABiABBixAzIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARI8AxQoQVYuQhwAXgAkAEAmAFwoAG1AqoBAzIuMbgBA8gBAPgBAZgCBKACyALCAgQQABgewgIGEAAYCBgemAMAiAYBkgcDMS4zoAeNFLIHAzAuM7gHxALCBwMyLTTIBw-ACAE&sclient=gws-wiz-img#sv=https://www.google.com/search?q=schneider&sca_esv=e2a3d4919e6a9815&rlz=1C1VDKB_enBR1152BR1152&udm=2&biw=1920&bih=911&sxsrf=APpeQnuXOiqHgKrHOQJyRb0MFXqMDhAPyQ%3A1782774174460&ei=nvlCaunHG6XE5OUPwrCB8AQ&ved=0ahUKEwjpjoirx62VAxUlIrkGHUJYAE4Q4dUDCBE&uact=5&oq=schneider&gs_lp=Egtnd3Mtd2l6LWltZyIJc2NobmVpZGVyMgcQIxjJAhgnMgcQIxjJAhgnMggQABiABBixAzIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARI8AxQoQVYuQhwAXgAkAEAmAFwoAG1AqoBAzIuMbgBA8gBAPgBAZgCBKACyALCAgQQABgewgIGEAAYCBgemAMAiAYBkgcDMS4zoAeNFLIHAzAuM7gHxALCBwMyLTTIBw-ACAE&sclient=gws-wiz-img#sv=CAMSWBoyKhBlLS1wblpoUHpSM0w0Q2NNMg4tcG5aaFB6UjNMNENjTToOQnVxa1JnN2dCUU9vVE0gBCocCgZtb3NhaWMSEGUtLXBuWmhQelIzTDRDY00YADABOAAYByDV6I2CCDoASggQARgBIAEoAQ" target="_blank">clique em mim</a></button>
+<script type="text/javascript">const audio = new Audio();
+    audio.src = "./mouse-click-sound.mp3";
+</script>
+</body>
+</html>
